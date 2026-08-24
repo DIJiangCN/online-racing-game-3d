@@ -1,0 +1,29 @@
+{
+  "name": "online-racing-game-3d",
+  "version": "1.0.0",
+  "description": "A real-time multiplayer 3D racing game with physics engine",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "build": "webpack --mode production",
+    "dev-build": "webpack --mode development --watch"
+  },
+  "keywords": ["racing", "multiplayer", "3d", "game"],
+  "author": "DIJiangCN",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "cannon-es": "^0.20.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4",
+    "@babel/core": "^7.22.0",
+    "@babel/preset-env": "^7.22.0",
+    "babel-loader": "^9.1.2"
+  }
+}
